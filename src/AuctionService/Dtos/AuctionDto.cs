@@ -1,0 +1,38 @@
+using AuctionService.Entities;
+
+namespace AuctionService.Dtos;
+
+public class AuctionDto
+{
+    public Guid Id { get; set; }
+
+    public decimal ReservePrice { get; set; }
+    
+    public string Seller { get; set; } = string.Empty;
+    
+    public string Winner { get; set; } = string.Empty;
+    
+    public decimal? SoldAmount { get; set; }
+    
+    public decimal? CurrentHighBid { get; set; }
+    
+    public DateTime CreatedAt { get; set; }
+    
+    public DateTime UpdatedAt { get; set; }
+    
+    public DateTime AuctionEnd { get; set; }
+    
+    public Status Status { get; set; }
+    
+    public string Make { get; set; } = string.Empty;
+    
+    public string Model { get; set; } = string.Empty;
+    
+    public int Year { get; set; }
+    
+    public string Color { get; set; } = string.Empty;
+    
+    public int Mileage { get; set; }
+    
+    public string ImageUrl { get; set; } = string.Empty;
+}
